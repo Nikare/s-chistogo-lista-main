@@ -13,13 +13,10 @@ h6,
 p,
 ul,
 ol,
-blockquote {
-  margin: 0;
-  padding: 0;
-}
-
+blockquote,
 figure {
   margin: 0;
+  padding: 0;
 }
 
 /* mixins */
@@ -56,6 +53,7 @@ figure {
 .header {
   display: flex;
   justify-content: space-between;
+  align-items: start;
   padding: 24px 20px;
 }
 
@@ -102,7 +100,7 @@ figure {
 
 .cover__title {
   color: #fff;
-  font-family: 'EB Garamond', sans-serif;
+  font-family: 'EB Garamond', serif;
   font-weight: 400;
   font-size: 4.5rem;
   line-height: 1;
@@ -116,6 +114,7 @@ figure {
 .intro__heading {
   display: flex;
   align-items: start;
+  justify-content: space-between;
   gap: 16px;
   color: #ccc;
 }
@@ -142,7 +141,7 @@ figure {
 }
 
 .content-section__subtitle {
-  font-family: 'EB Garamond', sans-serif;
+  font-family: 'EB Garamond', serif;
   font-weight: 500;
   font-size: 1.75rem;
   line-height: 1.15;
@@ -158,26 +157,16 @@ figure {
   display: flex;
   flex-direction: column;
   gap: 16px;
-  list-style: none;
+  padding-left: 16px;
 }
 
 .content-section__list-item {
   position: relative;
-  padding-left: 16px;
   line-height: 1.35;
 }
 
-.content-section__list-item::before {
-  content: '';
-  position: absolute;
-  top: 0.4875rem;
-  left: 0;
-  display: block;
-  width: 6px;
-  height: 6px;
-  border-radius: 50%;
-  line-height: 1.35;
-  background-color: #131313;
+.content-section__list-item::marker {
+  font-size: 1.1em;
 }
 
 .content-section__list-accent {
@@ -227,7 +216,7 @@ figure {
 }
 
 .card__title {
-  font-family: 'EB Garamond', sans-serif;
+  font-family: 'EB Garamond', serif;
   font-weight: 500;
 }
 
@@ -252,6 +241,7 @@ figure {
 .footer__links {
   display: flex;
   gap: 16px;
+  list-style: none;
 }
 
 .footer__link {
